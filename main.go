@@ -12,6 +12,7 @@ func main() {
 	database.Init()
 
 	r := gin.Default()
+	r.Use(handlers.CORSMiddleware())
 	r.MaxMultipartMemory = 8 << 20
 
 	api := r.Group("/api/v1")
