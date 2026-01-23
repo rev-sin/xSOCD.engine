@@ -157,3 +157,9 @@ func GetSubmissions(c *gin.Context) {
 	query.Find(&subs)
 	c.JSON(http.StatusOK, gin.H{"count": len(subs), "data": subs})
 }
+
+func GetAllSets(c *gin.Context) {
+	var sets []models.Set
+	database.DB.Find(&sets)
+	c.JSON(http.StatusOK, gin.H{"sets": sets})
+}

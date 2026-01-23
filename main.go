@@ -25,6 +25,7 @@ func main() {
 		{
 			admin.PATCH("/sets/:id", handlers.ToggleSet)
 			admin.GET("/submissions", handlers.GetSubmissions)
+			admin.GET("/sets", handlers.GetAllSets)
 		}
 	}
 
